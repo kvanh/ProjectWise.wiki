@@ -7,6 +7,7 @@ These are the Program Class Names that I am aware of for Bentley Systems applica
 | MicroStation CONNECT | 10.xx           | Bentley.MicroStation.Application.{39949BF5-7E21-4A7B-A640-6E7199B7D588}      | All 10.xx versions shared same PCN        |
 | MicroStation 2023    | 2023            | Bentley.MicroStation.Application.{6B0254D4-D37F-318A-BB2D-83924E8EAD88}      |                                           |
 | MicroStation 2024    | 2024            | Bentley.MicroStation.Application.{B7DEF9B8-26A3-3844-908C-1B245F257B09}      |                                           |
+| MicroStation 2025    | 2025            | Bentley.MicroStation.Application.{0FBAA73C-2684-30E5-A1EE-25D66CDEE9DD}      |                                           |
 | OpenRoads Designer   | Ver Independent | Bentley.OpenRoadsDesigner.Application                                        |                                           |
 | OpenRoads Designer   | up to 10.9      | Bentley.OpenRoadsDesigner.Application.{D11A86DD-FF26-4139-9C79-C1ABB4C8B5BF} | 10.9 and earlier shared the same PCN      |
 | OpenRoads Designer   | 10.10           | Bentley.OpenRoadsDesigner.Application.{359F376F-B120-3DD3-BC30-56D5687B766D} |                                           |
